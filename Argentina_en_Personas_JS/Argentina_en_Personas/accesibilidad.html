@@ -1,0 +1,48 @@
+<!doctype html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Prácticas de accesibilidad web aplicadas en Argentina en Personas." name="description"/>
+<title>Accesibilidad | Argentina en Personas</title>
+<link href="css/style.css" rel="stylesheet"/>
+</head>
+<body>
+<a class="skip-link" data-i18n="skip" href="#contenido">Saltar al contenido principal</a>
+<header class="site-header">
+<nav aria-label="Navegación principal" class="navbar" data-i18n-attr="aria-label:aria.nav">
+<a class="logo" href="index.html">🇦🇷 Argentina en Personas</a>
+<ul class="nav-list"><li data-nav="home"><a data-i18n="nav.home" href="index.html">Inicio</a></li><li class="has-dropdown" data-nav="characters"><a data-i18n="nav.characters" href="personajes.html">Personajes</a><ul class="dropdown" id="submenu-personajes"><li><a href="san-martin.html"><span class="dropdown-name">José de San Martín</span><span class="dropdown-cat" data-i18n="cat.history">Historia</span></a></li><li><a href="gardel.html"><span class="dropdown-name">Carlos Gardel</span><span class="dropdown-cat" data-i18n="cat.music">Música</span></a></li><li><a href="evita.html"><span class="dropdown-name">Eva Perón</span><span class="dropdown-cat" data-i18n="cat.women">Mujeres</span></a></li><li><a href="mercedes-sosa.html"><span class="dropdown-name">Mercedes Sosa</span><span class="dropdown-cat" data-i18n="cat.music">Música</span></a></li><li><a href="cerati.html"><span class="dropdown-name">Gustavo Cerati</span><span class="dropdown-cat" data-i18n="cat.music">Música</span></a></li><li><a href="borges.html"><span class="dropdown-name">Jorge Luis Borges</span><span class="dropdown-cat" data-i18n="cat.literature">Literatura</span></a></li><li><a href="maradona.html"><span class="dropdown-name">Diego Maradona</span><span class="dropdown-cat" data-i18n="cat.sport">Deporte</span></a></li><li><a href="messi.html"><span class="dropdown-name">Lionel Messi</span><span class="dropdown-cat" data-i18n="cat.sport">Deporte</span></a></li><li class="dropdown-all"><a data-i18n="nav.all" href="personajes.html">Ver todos los personajes</a></li></ul></li><li data-nav="identity"><a data-i18n="nav.identity" href="identidad.html">Identidad</a></li><li data-nav="timeline"><a data-i18n="nav.timeline" href="timeline.html">Línea del tiempo</a></li><li class="lang-switch" data-nav="lang"><div aria-label="Idioma" data-i18n-attr="aria-label:aria.lang" role="group"><button aria-label="Español" aria-pressed="true" data-lang="es" lang="es" type="button">ES</button><button aria-label="English" aria-pressed="false" data-lang="en" lang="en" type="button">EN</button></div></li></ul>
+</nav>
+</header>
+<main id="contenido">
+<section class="page-header">
+<div class="container">
+<p class="eyebrow" data-es-only="">Documentación del proyecto</p>
+<h1 data-es-only="">Buenas prácticas de accesibilidad</h1>
+<p data-es-only="">El sitio aplica prácticas inspiradas en WCAG 2.2 nivel AA como referencia de diseño accesible.</p>
+</div>
+</section>
+<section class="section">
+<div class="container section-intro">
+<h2 data-es-only="">HTML semántico</h2>
+<p data-es-only="">Se emplean <code>header</code>, <code>nav</code>, <code>main</code>, <code>section</code>, <code>article</code> y <code>footer</code> para distinguir las áreas del sitio y facilitar la interpretación de su estructura.</p>
+<h2 data-es-only="">Texto alternativo en imágenes</h2>
+<p data-es-only="">Las imágenes informativas incluyen el atributo <code>alt</code> con una descripción relacionada con su contenido visual.</p>
+<h2 data-es-only="">Encabezados ordenados</h2>
+<p data-es-only="">Las páginas utilizan un encabezado principal <code>h1</code> y subtítulos <code>h2</code> y <code>h3</code> para organizar el contenido.</p>
+<h2 data-es-only="">Teclado y foco visible</h2>
+<p data-es-only="">Los enlaces pueden recorrerse con teclado, cuentan con un indicador de foco y se incluye un enlace para saltar directamente al contenido principal.</p>
+<h2 data-es-only="">Contraste de color</h2>
+<p data-es-only="">Se seleccionaron colores con contraste alto para textos principales. La relación debe verificarse también durante las pruebas de accesibilidad.</p>
+<h2 data-es-only="">Diseño adaptable</h2>
+<p data-es-only="">Las media queries cambian la distribución de columnas en pantallas medianas y pequeñas. Se recomienda comprobar el sitio a 320 px de ancho y en un equipo de escritorio.</p>
+<h2 data-es-only="">Alcance de las pruebas</h2>
+<p data-es-only="">La revisión del código no sustituye una auditoría completa. Las pruebas con Lighthouse deben ejecutarse en el navegador y sus resultados deben registrarse antes de presentar la entrega final.</p>
+</div>
+</section>
+</main>
+<footer class="site-footer"><div class="container"><p><strong>Argentina en Personas</strong></p><p data-i18n="footer.text">Sitio educativo sobre historia, cultura, música y deporte argentinos.</p><p><a data-i18n="nav.home" href="index.html">Inicio</a> · <a data-i18n="footer.access" href="accesibilidad.html">Accesibilidad</a></p></div></footer>
+<script defer="" src="js/i18n.js"></script><script defer="" src="js/main.js"></script></body>
+</html>
